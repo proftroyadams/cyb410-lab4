@@ -16,7 +16,7 @@ Lecture 8 runs AFL++ on a C program. This lab uses a small Python fuzzer in its 
 Work only on this code.
 
 ## Setup
-1. Create your own copy of the template repository. Open your copy in Codespaces. The first start takes a few minutes. If asked whether you trust the folder, choose Trust Folder & Continue.
+1. Create your own copy of the template repository. Set Visibility to Private, because GitHub starts with Public. Open your copy in Codespaces. The first start takes a few minutes. If asked whether you trust the folder, choose Trust Folder & Continue.
 2. Run `make test`. Both tests pass.
 3. Read the rules at the top of `card.py`, then read `fuzz.py`. Do not repair anything before Part 3.
 
