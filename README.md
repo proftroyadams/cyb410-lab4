@@ -31,7 +31,7 @@ The folder `saved/` holds 12 inputs from an earlier campaign. Everyone gets the 
 
 1. Run `make replay`. Each line shows the kind of failure and the calls that led to it.
 2. Fill in `triage.csv`. In `cause`, use a short label of your own, and give inputs with the same cause the same label. In `failure`, copy the kind of failure. Two failures have one cause if one sensible repair stops both, so read the code: the place where the program fails is not always the place that is wrong. (8 points)
-3. Take one input for each cause and shrink it with `python3 fuzz.py min saved/crash01` (use your own file name). Record the result. (4 points)
+3. Take one input for each cause and shrink it with `python3 fuzz.py min saved/crash01` (use your own file name). Record the result. A few inputs are already as short as the tool can make them. If yours is, say so. (4 points)
 4. A correct answer has four causes. On how many different lines do the 12 inputs fail? Explain the difference. (2 points)
 
 ## Part 3: repair (12 points)

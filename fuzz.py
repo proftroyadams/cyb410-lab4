@@ -92,14 +92,16 @@ def minimize(path):
     error = run(text)[1]
     if not error:
         return print("this input does not fail")
-    goal, at = where(error), 0
-    while at < len(text):
-        shorter = text[:at] + text[at + 1:]
+    goal, size, at = where(error), len(text), 0
+    while size > 0:  # try to cut long pieces first, then shorter ones
+        shorter = text[:at] + text[at + size:]
         again = run(shorter)[1]
         if again and where(again) == goal:
-            text, at = shorter, 0
-        else:
+            text, size, at = shorter, len(shorter), 0
+        elif at + size < len(text):
             at += 1
+        else:
+            size, at = size - 1, 0
     print(f"{text}\n{goal}")
 
 
